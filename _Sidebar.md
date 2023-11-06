@@ -5,9 +5,8 @@
   </a>
 </h1>
 
-<h1>Progress</h1>
+<h1>😀위클리 스크럼</h1>
 <details>
-  <li>😀위클리 스크럼</li>
   <summary>4월</summary>
   <ul>
     <li>
