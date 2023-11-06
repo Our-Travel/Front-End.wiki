@@ -1,4 +1,4 @@
-<h1><a href="https://github.com/kindergarten-udon/udon-house/wiki">Home</a></h1>
+<h1><a href="https://github.com/Our-Travel/Front-End/wiki">Home</a></h1>
 <h1>
   <a href="https://github.com/orgs/Our-Travel/projects/6">
     Product Backlog
