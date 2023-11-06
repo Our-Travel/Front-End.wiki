@@ -7,7 +7,7 @@
 
 <h1>Progress</h1>
 <details>
-  <h2>😀위클리 스크럼</h2>
+  <li>😀위클리 스크럼</li>
   <summary>4월</summary>
   <ul>
     <li>
