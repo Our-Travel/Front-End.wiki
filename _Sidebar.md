@@ -100,8 +100,23 @@
   <summary>8월</summary>
   <ul>
     <li>
-      <a href="https://github.com/Our-Travel/Front-End/wiki/23%E2%80%9004%E2%80%9027">
-        4월 27일
+      <a href="https://github.com/Our-Travel/Front-End/wiki/23%E2%80%9008%E2%80%9007">
+        8월 7일
+      </a>
+    </li>
+    <li>
+      <a href="https://github.com/Our-Travel/Front-End/wiki/23%E2%80%9008%E2%80%9014">
+        8월 14일
+      </a>
+    </li>
+    <li>
+      <a href="https://github.com/Our-Travel/Front-End/wiki/23%E2%80%9008%E2%80%9021">
+        8월 21일
+      </a>
+    </li>
+    <li>
+      <a href="https://github.com/Our-Travel/Front-End/wiki/23%E2%80%9008%E2%80%9028">
+        8월 28일
       </a>
     </li>
   </ul>
@@ -110,8 +125,23 @@
   <summary>9월</summary>
   <ul>
     <li>
-      <a href="https://github.com/Our-Travel/Front-End/wiki/23%E2%80%9004%E2%80%9027">
-        4월 27일
+      <a href="https://github.com/Our-Travel/Front-End/wiki/23%E2%80%9009%E2%80%9004">
+        9월 4일
+      </a>
+    </li>
+    <li>
+      <a href="https://github.com/Our-Travel/Front-End/wiki/23%E2%80%9009%E2%80%9011">
+        9월 11일
+      </a>
+    </li>
+    <li>
+      <a href="https://github.com/Our-Travel/Front-End/wiki/23%E2%80%9009%E2%80%9018">
+        9월 18일
+      </a>
+    </li>
+    <li>
+      <a href="https://github.com/Our-Travel/Front-End/wiki/23%E2%80%9009%E2%80%9025">
+        9월 25일
       </a>
     </li>
   </ul>
@@ -120,8 +150,18 @@
   <summary>10월</summary>
   <ul>
     <li>
-      <a href="https://github.com/Our-Travel/Front-End/wiki/23%E2%80%9004%E2%80%9027">
-        4월 27일
+      <a href="https://github.com/Our-Travel/Front-End/wiki/23%E2%80%9010%E2%80%9003">
+        10월 3일
+      </a>
+    </li>
+    <li>
+      <a href="https://github.com/Our-Travel/Front-End/wiki/23%E2%80%9010%E2%80%9010">
+        10월 10일
+      </a>
+    </li>
+    <li>
+      <a href="https://github.com/Our-Travel/Front-End/wiki/23%E2%80%9010%E2%80%9012">
+        10월 12일
       </a>
     </li>
   </ul>
