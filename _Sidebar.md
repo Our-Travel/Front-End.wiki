@@ -25,8 +25,18 @@
   <summary>5월</summary>
   <ul>
     <li>
-      <a href="https://github.com/Our-Travel/Front-End/wiki/23%E2%80%9004%E2%80%9027">
-        4월 27일
+      <a href="https://github.com/Our-Travel/Front-End/wiki/23%E2%80%9005%E2%80%9002">
+        5월 2일
+      </a>
+    </li>
+    <li>
+      <a href="https://github.com/Our-Travel/Front-End/wiki/23%E2%80%9005%E2%80%9008">
+        5월 8일
+      </a>
+    </li>
+    <li>
+      <a href="https://github.com/Our-Travel/Front-End/wiki/23%E2%80%9005%E2%80%9015">
+        5월 15일
       </a>
     </li>
   </ul>
