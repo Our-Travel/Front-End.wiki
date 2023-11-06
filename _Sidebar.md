@@ -1,19 +1,13 @@
 <h1><a href="https://github.com/kindergarten-udon/udon-house/wiki">Home</a></h1>
 <h1>
-  <a href="https://github.com/orgs/kindergarten-udon/projects/1/views/1">
+  <a href="https://github.com/orgs/Our-Travel/projects/6">
     Product Backlog
-  </a>
-</h1>
-
-<h1>
-  <a href="https://github.com/orgs/kindergarten-udon/projects/3">
-    Bug / Q&A
   </a>
 </h1>
 
 <h1>Progress</h1>
 <details>
-  <summary>😀데일리 스크럼</summary>
+  <summary>😀위클리 스크럼</summary>
   <ul>
     <li>
       <a href="https://github.com/kindergarten-udon/udon-house/wiki/03.10-daily-scrum">
