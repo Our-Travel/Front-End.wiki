@@ -7,7 +7,8 @@
 
 <h1>Progress</h1>
 <details>
-  <summary>😀위클리 스크럼</summary>
+  <h2>😀위클리 스크럼</h2>
+  <summary>4월</summary>
   <ul>
     <li>
       <a href="https://github.com/kindergarten-udon/udon-house/wiki/03.10-daily-scrum">
