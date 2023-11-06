@@ -10,70 +10,11 @@
   <summary>4월</summary>
   <ul>
     <li>
-      <a href="https://github.com/kindergarten-udon/udon-house/wiki/03.10-daily-scrum">
-        3월 10일
+      <a href="https://github.com/Our-Travel/Front-End/wiki/23%E2%80%9004%E2%80%9027">
+        4월 27일
       </a>
     </li>
-    <li>
-      <a href="https://github.com/kindergarten-udon/udon-house/wiki/03.13-daily-scrum">
-        3월 13일
-      </a>
-    </li>
-    <li>
-      <a href="https://github.com/kindergarten-udon/udon-house/wiki/03.14-daily-scrum">
-        3월 14일
-      </a>
-    </li>
-    <li>
-      <a href="https://github.com/kindergarten-udon/udon-house/wiki/03.15-daily-scrum">
-        3월 15일
-      </a>
-    </li>
-    <li>
-      <a href="https://github.com/kindergarten-udon/udon-house/wiki/03.16-daily-scrum">
-        3월 16일
-      </a>
-    </li>
-    <li>
-      <a href="https://github.com/kindergarten-udon/udon-house/wiki/03.17-daily-scrum">
-        3월 17일
-      </a>
-    </li>
-    <li>
-      <a href="https://github.com/kindergarten-udon/udon-house/wiki/03.20-daily-scrum">
-        3월 20일
-      </a>
-    </li>
- <li>
-      <a href="https://github.com/kindergarten-udon/udon-house/wiki/03.21-daily-scrum">
-        3월 21일
-      </a>
-    </li>
- <li>
-      <a href="https://github.com/kindergarten-udon/udon-house/wiki/03.22-daily-scrum">
-        3월 22일
-      </a>
-    </li>
- <li>
-      <a href="https://github.com/kindergarten-udon/udon-house/wiki/03.23-daily-scrum">
-        3월 23일
-      </a>
-    </li>
-<li>
-      <a href="https://github.com/kindergarten-udon/udon-house/wiki/03.24-daily-scrum">
-        3월 24일
-      </a>
-    </li>
-<li>
-      <a href="https://github.com/kindergarten-udon/udon-house/wiki/03.27-daily-scrum">
-        3월 27일
-      </a>
-    </li>
-<li>
-      <a href="https://github.com/kindergarten-udon/udon-house/wiki/03.28-daily-scrum">
-        3월 28일
-      </a>
-    </li>
+    
   </ul>
 </details>
 
