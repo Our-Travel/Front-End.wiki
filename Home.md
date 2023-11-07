@@ -1,4 +1,4 @@
-## OT(OurTravel) 프로젝트의 구성원
+## OT(OurTravel) Front-End 프로젝트의 구성원
 
 |[이주형(leejh4197)](https://github.com/leejh4197)|[조윤호(dydgh142)](https://github.com/dydgh142)|[장재우(oweaj)](https://github.com/oweaj)|[김수민(sumin-Kim-00)](https://github.com/sumin-Kim-00)|
 |------|---|---|---|
